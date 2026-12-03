@@ -26,4 +26,3 @@ int main(){
 
 
 
-//sum of binary digit
