@@ -1,5 +1,5 @@
+//count the number of digits in a given number using a while loop.
 // #include <stdio.h>
-
 // int main(void) {
 //     int n, count = 0;
 //     scanf("%d", &n);
@@ -10,3 +10,5 @@
 //     printf("Digits: %d\n", count);
 //     return 0;
 // }
+
+
